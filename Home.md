@@ -4,7 +4,7 @@ AI shopping system is a AI multi-agent shopping system. It is a shopping assista
 
 ## Table of contents
 * Home
-* Project Review
+* Project Overview
 * Software Architecture and Design Diagrams
 * Requirements Traceability Matrix
 * Proof of Scrum Meetings
