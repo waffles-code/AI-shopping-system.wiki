@@ -1,3 +1,6 @@
+# ENTITY DIAGRAM
+
+
 # USE CASE DIAGRAM
 [use case diagram](https://drive.google.com/file/d/1oSZqAlJG6iFE4-jU7nRwMPtTCPss967R/view?usp=sharing)
 
